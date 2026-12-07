@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+scikit-lear == 1.7.2
+factor-analyzer
+openppyxl
+jupyter
